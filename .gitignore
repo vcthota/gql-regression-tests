@@ -1,0 +1,48 @@
+# Maven
+target/
+.classpath
+.project
+.settings/
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+target/logs/
+
+# Test reports
+test-results/
+karate-reports/
+coverage/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node (if used for tooling)
+node_modules/
+package-lock.json
+yarn.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+dist/
+*.class
